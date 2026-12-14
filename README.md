@@ -1,16 +1,16 @@
 <h1 align="center">
-  <img src="imagenes/streamviewer.png" width="40" align="center" alt=""> StreamViewer
+  <img src="https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/streamviewer.png" width="40" align="center" alt=""> StreamViewer
 </h1>
 
 <p align="center">Mira Twitch en Windows. Pausa el directo, vuelve atrás y coloca el chat donde quieras.</p>
 
 <p align="center">
-  <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/download/v1.4.4/StreamViewer-Setup-1.4.4-x64.exe"><img src="imagenes/descargar.png" width="280" alt="Descargar StreamViewer para Windows de 64 bits"></a>
+  <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/download/v1.4.4/StreamViewer-Setup-1.4.4-x64.exe"><img src="https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/descargar.png" width="280" alt="Descargar StreamViewer para Windows de 64 bits"></a>
   <br>
   Versión 1.4.4 · 64 bits (x64) · <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/latest">Novedades</a>
 </p>
 
-![Reproductor de StreamViewer con el chat flotante sobre el vídeo, una respuesta y un usuario destacado](imagenes/directo.jpg)
+![Reproductor de StreamViewer con el chat flotante sobre el vídeo, una respuesta y un usuario destacado](https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/directo.jpg)
 
 ## Tu primer directo
 
@@ -23,7 +23,7 @@ Puedes ver directos y leer el chat **sin iniciar sesión**. Conecta tu cuenta de
 <details>
 <summary>¿Windows muestra «Editor desconocido»?</summary>
 
-El instalador de esta versión no lleva certificado de editor. Comprueba que el archivo procede de [la página de descargas de StreamViewer](https://github.com/GuillemSR/StreamViewer-Updates/releases/tag/v1.4.4). Si tienes dudas, no lo ejecutes.
+Este aviso puede aparecer si Windows no consigue verificar al editor del instalador. Comprueba que el archivo procede de [la página de descargas de StreamViewer](https://github.com/GuillemSR/StreamViewer-Updates/releases/tag/v1.4.4). Si tienes dudas, no lo ejecutes.
 
 </details>
 
@@ -31,7 +31,7 @@ El instalador de esta versión no lleva certificado de editor. Comprueba que el 
 
 Tus favoritos aparecen primero. En **Seguir viendo** puedes retomar un vídeo justo donde lo dejaste.
 
-![Inicio con los canales seguidos a la izquierda, los directos en curso y los vídeos a medio ver](imagenes/inicio.jpg)
+![Inicio con los canales seguidos a la izquierda, los directos en curso y los vídeos a medio ver](https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/inicio.jpg)
 
 - **Controla la reproducción.** Elige la calidad, retrocede por el tramo disponible y vuelve al directo con un clic.
 - **Personaliza el chat.** Colócalo al lado del vídeo o encima, ajusta la transparencia y destaca a tus amigos por colores.
