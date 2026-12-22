@@ -13,11 +13,11 @@
   Versión 1.5.1 · 64 bits (x64) · <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/latest">Novedades</a>
 </p>
 
-![El reproductor de Estudio con el chat flotante, la barra de canales y los controles para retroceder en el directo](https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/reproductor.jpg)
+![El reproductor de StreamViewer con el chat flotante, la barra de canales y los controles para retroceder en el directo](https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/reproductor.jpg)
 
 ## Explora sin perderte el directo
 
-Con la ficha lateral de **Estudio**, consulta otro canal sin salir del chat. Al volver a **Inicio**, el vídeo pasa al minirreproductor y respeta la pausa.
+Con la ficha lateral de **StreamViewer**, consulta otro canal sin salir del chat. Al volver a **Inicio**, el vídeo pasa al minirreproductor y respeta la pausa.
 
 ![Se abre la ficha de MareaAlta mientras sigue el directo de MonteSur. Al volver a Inicio, el vídeo se reduce a una esquina y se puede ampliar de nuevo.](https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/explorar.webp)
 
