@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/download/v1.5.0/StreamViewer-Setup-1.5.0-x64.exe"><img src="https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/descargar.png" width="280" alt="Descargar StreamViewer para Windows de 64 bits"></a>
+  <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/download/v1.5.1/StreamViewer-Setup-1.5.1-x64.exe"><img src="https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/descargar.png" width="280" alt="Descargar StreamViewer para Windows de 64 bits"></a>
   <br>
-  Versión 1.5.0 · 64 bits (x64) · <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/latest">Novedades</a>
+  Versión 1.5.1 · 64 bits (x64) · <a href="https://github.com/GuillemSR/StreamViewer-Updates/releases/latest">Novedades</a>
 </p>
 
 ![El reproductor de Estudio con el chat flotante, la barra de canales y los controles para retroceder en el directo](https://raw.githubusercontent.com/GuillemSR/StreamViewer-Updates/refs/heads/imagenes/reproductor.jpg)
@@ -47,7 +47,7 @@ Elige tu color en **Configuración**. Acopla el chat al lateral o arrástralo so
 
 ## Tu primer directo
 
-1. [Descarga el instalador (.exe)](https://github.com/GuillemSR/StreamViewer-Updates/releases/download/v1.5.0/StreamViewer-Setup-1.5.0-x64.exe), ábrelo y sigue los pasos.
+1. [Descarga el instalador (.exe)](https://github.com/GuillemSR/StreamViewer-Updates/releases/download/v1.5.1/StreamViewer-Setup-1.5.1-x64.exe), ábrelo y sigue los pasos.
 2. Pulsa **Ctrl+K** y escribe el nombre exacto de un canal o pega su enlace de Twitch.
 3. Pulsa **Intro** y elige **Ver directo**.
 
@@ -56,7 +56,7 @@ Mira directos y lee el chat **sin iniciar sesión**. Conecta Twitch para ver tus
 <details>
 <summary>¿Windows muestra «Editor desconocido»?</summary>
 
-Windows puede mostrar este aviso si no reconoce al editor. Comprueba que el instalador procede de [la página de descargas de StreamViewer](https://github.com/GuillemSR/StreamViewer-Updates/releases/tag/v1.5.0). Si tienes dudas, no lo ejecutes.
+Windows puede mostrar este aviso si no reconoce al editor. Comprueba que el instalador procede de [la página de descargas de StreamViewer](https://github.com/GuillemSR/StreamViewer-Updates/releases/tag/v1.5.1). Si tienes dudas, no lo ejecutes.
 
 </details>
 
